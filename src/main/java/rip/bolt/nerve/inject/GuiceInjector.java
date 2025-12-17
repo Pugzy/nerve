@@ -2,7 +2,7 @@ package rip.bolt.nerve.inject;
 
 import java.lang.reflect.InvocationTargetException;
 
-import javax.inject.Inject;
+import com.google.inject.Inject;
 
 public class GuiceInjector implements com.sk89q.minecraft.util.commands.Injector {
 

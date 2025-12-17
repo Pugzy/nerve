@@ -2,10 +2,10 @@ package rip.bolt.nerve.inject;
 
 import java.util.Set;
 
-import javax.inject.Inject;
-import javax.inject.Provider;
-
 import org.slf4j.Logger;
+
+import com.google.inject.Inject;
+import com.google.inject.Provider;
 
 import com.velocitypowered.api.event.EventManager;
 

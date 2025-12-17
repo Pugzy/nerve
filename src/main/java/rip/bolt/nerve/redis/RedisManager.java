@@ -2,8 +2,7 @@ package rip.bolt.nerve.redis;
 
 import java.util.Arrays;
 
-import javax.inject.Inject;
-
+import com.google.inject.Inject;
 import org.slf4j.Logger;
 
 import com.velocitypowered.api.proxy.ProxyServer;

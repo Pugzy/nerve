@@ -1,7 +1,6 @@
 package rip.bolt.nerve.inject.commands;
 
-import javax.inject.Inject;
-
+import com.google.inject.Inject;
 import com.sk89q.bungee.util.CommandExecutor;
 import com.sk89q.bungee.util.CommandRegistration;
 import com.sk89q.bungee.util.VelocityCommandsManager;

@@ -1,7 +1,6 @@
 package rip.bolt.nerve.utils;
 
-import javax.inject.Inject;
-
+import com.google.inject.Inject;
 import com.velocitypowered.api.proxy.ProxyServer;
 
 import rip.bolt.nerve.NervePlugin;

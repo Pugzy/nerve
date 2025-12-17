@@ -2,9 +2,8 @@ package rip.bolt.nerve.gson;
 
 import java.time.Instant;
 
-import javax.inject.Singleton;
-
 import com.google.gson.Gson;
+import com.google.inject.Singleton;
 import com.google.gson.GsonBuilder;
 import com.google.inject.AbstractModule;
 import com.google.inject.Provides;

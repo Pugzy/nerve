@@ -2,10 +2,9 @@ package rip.bolt.nerve.inject.config;
 
 import java.util.Objects;
 
-import javax.inject.Inject;
-import javax.inject.Provider;
-
 import com.google.gson.Gson;
+import com.google.inject.Inject;
+import com.google.inject.Provider;
 import com.google.inject.Binder;
 import com.google.inject.Singleton;
 

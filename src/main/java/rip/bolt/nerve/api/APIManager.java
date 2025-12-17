@@ -3,9 +3,8 @@ package rip.bolt.nerve.api;
 import java.util.List;
 import java.util.UUID;
 
-import javax.inject.Inject;
-
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.google.inject.Inject;
 
 import okhttp3.OkHttpClient;
 import retrofit2.Retrofit;

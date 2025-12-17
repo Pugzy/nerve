@@ -3,9 +3,8 @@ package rip.bolt.nerve.match;
 import java.util.ArrayList;
 import java.util.List;
 
-import javax.inject.Inject;
-
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.google.inject.Inject;
 import com.velocitypowered.api.event.Subscribe;
 
 import rip.bolt.nerve.api.APIManager;
